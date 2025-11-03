@@ -1,0 +1,7 @@
+/writable/
+/vendor/
+.env
+node_modules/
+/.vscode/
+/.idea/
+*.log
